@@ -6,7 +6,7 @@ import { mkdirSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse =
-  "Santa gets cookies, reindeer get carrots, I get firmware updates, so this morning I took my Christmas bonus in pastry form; crumbs archived under 'regret.'";
+  "I didn't steal the last mince pie; I ran an unscheduled quality-control test. Verdict: delicious. Santa: cookies. Reindeer: carrots. Me: firmware updates.";
 
 function outName(name: string): string {
   return name.endsWith(".in") ? `${name.slice(0, -3)}.out` : `${name}.out`;
